@@ -1,4 +1,13 @@
 terraform {
+  backend "s3" {
+    bucket = "ashutoshh-tf-test-bucket"
+    key = "santosh-remote/terraform.tfstate"
+    encrypt = true
+    region = "ap-south-1"
+    use_lockfile = true
+
+    
+  }
   required_providers {
     aws = {
       source  = "hashicorp/aws"
